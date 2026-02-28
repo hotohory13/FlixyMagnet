@@ -1,0 +1,29 @@
+# Python temporary files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# IDE Settings
+.idea/
+.vscode/
+
+# Build artifacts
+build/
+# dist/  # Uncomment if you don't want to upload the .exe folder
+
+# Local Data and Session (Personal)
+flixy.db
+session.txt
+
+# Local Cache (Auto-generated)
+movie_details/
+movie_posters/
+
+# OS specific files
+.DS_Store
+Thumbs.db
